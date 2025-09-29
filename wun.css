@@ -1,0 +1,60 @@
+/* Import custom fonts using @font-face */
+@font-face {
+    font-family: 'Permanent marker'; /* Font name used in CSS */
+    src: url('fonts/PermanentMarker-Regular.ttf'); /* Path to font file */
+}
+@font-face{
+    font-family: 'Roboto'; /* Another custom font */
+    src: url('fonts/Roboto-Regular.ttf'); /* Path to font file */
+}
+
+/* Apply box-sizing to all elements for easier sizing and layout */
+*{
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body{
+    font-family:'permanent marker', Roboto; /* Use custom fonts */
+    line-weight: 1em; /* ❌ Incorrect property, should be 'line-height' */
+    background-image: url(/imagess/range.jpg); /* Set background image */
+    background-position: center; /* Center the background image */
+    background-size: cover; /* Cover entire area */
+    background-attachment: fixed; /* Fix background when scrolling */
+    color: hsl(0, 0%, 0%); /* Text color (black) */
+    font-size: 1.2em; /* Base font size */
+}
+
+/* Styling for all h1 headings */
+h1{
+    text-shadow: 2px 5px 5px hsl(0, 100%, 50%), -2px -5px 5px hsl(182, 100%, 50%); /* Adds colorful shadow */
+    text-align:center; /* Center the text */
+}
+
+/* Image with id 'img2' */
+#img2{
+    margin:10px; /* Adds spacing around the image */
+}
+
+/* Pagination container */
+.pagination{
+    text-align: center; /* Center all pagination links */
+}
+
+/* Pagination links styling */
+.pagination a{
+    color:black; /* Text color */
+    text-decoration: none; /* Remove underline */
+    padding:8px 15px; /* Add spacing around links */
+    text-size:0.5em; /* ❌ Incorrect property, should be 'font-size' */
+}
+
+/* Active pagination link styling */
+.pagination:active a{
+    background-color: greenyellow; /* Highlight active link */
+}
+
+/* Hover effect for pagination container */
+.pagination:hover{
+    background-color: aqua; /* Changes background on hover */
+}
