@@ -1,3 +1,5 @@
+/* Minor update for second commit */
+
 /* Import custom fonts using @font-face */
 @font-face {
     font-family: 'Permanent marker'; /* Font name used in CSS */
@@ -16,7 +18,7 @@
 /* Body styling */
 body{
     font-family:'permanent marker', Roboto; /* Use custom fonts */
-    line-weight: 1em; /* ❌ Incorrect property, should be 'line-height' */
+    line-height: 1.5em;
     background-image: url(/imagess/range.jpg); /* Set background image */
     background-position: center; /* Center the background image */
     background-size: cover; /* Cover entire area */
@@ -46,7 +48,7 @@ h1{
     color:black; /* Text color */
     text-decoration: none; /* Remove underline */
     padding:8px 15px; /* Add spacing around links */
-    text-size:0.5em; /* ❌ Incorrect property, should be 'font-size' */
+    font-size:0.8em;
 }
 
 /* Active pagination link styling */
